@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACLI Bari-Bat - Sede Unificata e Contatti</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Colori ACLI */
+            --acli-blue: #007BFF; /* Blu primario */
+            --acli-green: #28A745; /* Verde per accenti/orari */
+            --text-dark: #333333;
+            --background-page: #F4F4F4; /* Sfondo pagina sito */
+            --card-background: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-page);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* 1. TESTATA SUPERIORE (Stile Sito Web) */
+        .top-header {
+            background-color: var(--acli-blue);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .top-header h1 {
+            margin: 0;
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        /* Contenitore principale (centratura della card) */
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        /* 2. CARD CENTRALE (Contenuto) */
+        .info-card {
+            background-color: var(--card-background);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+        }
+
+        /* Intestazione Card */
+        .card-title {
+            color: var(--acli-blue);
+            font-size: 1.8em;
+            font-weight: 600;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .card-subtitle {
+             text-align: center;
+             color: var(--text-dark);
+             margin-bottom: 25px;
+        }
+
+        .logo-placeholder {
+            font-size: 2.5em;
+            color: var(--acli-blue);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        /* 2.1. Avviso */
+        .alert {
+            background-color: #fff3cd; /* Giallo Chiaro per Avviso */
+            color: #856404;
+            border: 1px solid #ffeeba;
+            padding: 10px;
+            margin: 20px 0;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        /* 2.2. Sezioni Interne */
+        .section-header {
+            font-size: 1.3em;
+            color: var(--acli-blue);
+            margin-top: 20px;
+            margin-bottom: 10px;
+            text-align: left;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .section-header .icon {
+            color: var(--acli-green);
+            margin-right: 8px;
+        }
+        
+        /* Orari */
+        .schedule {
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .schedule-item strong {
+            display: block;
+            font-size: 1.1em;
+            color: var(--acli-green);
+            margin-top: 5px;
+        }
+        
+        /* 2.3. Contatti Telefonici */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .contact-box {
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            text-align: center;
+        }
+        
+        .contact-box h4 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            color: var(--acli-blue);
+        }
+
+        .phone-number {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin: 5px 0 10px 0;
+        }
+
+        .cta-button {
+            display: block;
+            width: 80%;
+            margin: 0 auto;
+            background-color: var(--acli-blue);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        /* 2.4. Mappa Minimalista */
+        .map-section {
+            padding-top: 25px;
+            text-align: center;
+        }
+        
+        #map-illustration {
+            margin: 15px auto 10px auto;
+            max-width: 250px;
+            height: 80px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        #map-illustration .pin {
+            font-size: 1.8em;
+            color: #dc3545; /* Rosso per il pin */
+            margin-right: 5px;
+        }
+        
+        .map-link {
+            color: var(--acli-blue);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        /* Adattamento per schermi più piccoli */
+        @media (max-width: 650px) {
+            .container {
+                margin: 0;
+                padding: 0;
+            }
+            .info-card {
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-header">
+        <h1>ACLI BARI-BAT</h1>
+    </div>
+
+    <div class="container">
+        <div class="info-card">
+            <div class="logo-placeholder">
+                🗂️
+            </div>
+            <p class="card-subtitle">Uffici Acli</p>
+            <h2 class="card-title">SERVIZI CAF & PATRONATO</h2>
+
+            <div class="alert">
+                **Avviso Importante:** Entrambi i servizi (CAF e Patronato) si trovano in **Sede Unica** in Via De Bellis 37 a causa di lavori in corso.
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+
+            <h3 class="section-header"><span class="icon">📍</span> Dove Trovarci</h3>
+            <p style="font-size: 1.1em; font-weight: 600;">Via De Bellis 37, Bari</p>
+
+            <h3 class="section-header"><span class="icon">⏰</span> Orari di Apertura</h3>
+            <div class="schedule">
+                <div class="schedule-item">
+                    <p>MATTINA</p>
+                    <strong>09:00 - 12:30</strong>
+                </div>
+                <div class="schedule-item">
+                    <p>POMERIGGIO</p>
+                    <strong>15:00 - 17:30</strong>
+                </div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0;">
+            
+            <h3 class="section-header"><span class="icon">📞</span> Contatti Telefonici</h3>
+            
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <h4>CAF</h4>
+                    <p class="phone-number">080 596 8425</p>
+                    <a href="tel:0805968425" class="cta-button">CHIAMA CAF</a>
+                </div>
+
+                <div class="contact-box">
+                    <h4>PATRONATO</h4>
+                    <p class="phone-number">080 864 5545</p>
+                    <a href="tel:0808645545" class="cta-button">CHIAMA PATRONATO</a>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <h4 style="color: var(--text-dark);">Raggiungici Facilmente</h4>
+                <div id="map-illustration">
+                    <span class="pin">📌</span>
+                    <span class="address-text">Via De Bellis 37</span>
+                </div>
+                <a href="https://maps.app.goo.gl/M4rJv2y4WJ7zR9V18" target="_blank" class="map-link">Visualizza su Google Maps</a>
+            </div>
+
+        </div> </div> </body>
+</html>
